@@ -28,5 +28,15 @@ def get_orders():
     ]
     return jsonify(orders)
 
+
+@app.route("/orders/pc", methods=["GET"])
+def get_orders_pc():
+    orders = [
+        {"id": 1, "item_desc": "Ipad", "price": 450, "customer_id": "7f30f3ae-780a-43bd-a8b6-6be1ae644835"},
+        {"id": 2, "item_desc": "Apple Pen", "price": 65, "customer_id": "7f30f3ae-780a-43bd-a8b6-6be1ae644835"},
+        {"id": 3, "item_desc": "Macbook Air", "price": 1200, "customer_id": "373f4da0-a570-4e37-8054-4a4758dc4b51"},
+    ]
+    return jsonify(orders)
+
 if __name__ == "__main__":
     app.run(debug=True)
