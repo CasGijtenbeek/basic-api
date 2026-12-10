@@ -1,4 +1,5 @@
 from flask import Flask, jsonify
+import time
 
 app = Flask(__name__)
 
@@ -26,6 +27,7 @@ def get_orders():
         {"id": 2, "item_desc": "Apple Pen", "price": 65, "customer_id": "97bdd832-b80f-4e84-90c6-99add74e57c1"},
         {"id": 3, "item_desc": "Macbook Air", "price": 1200, "customer_id": "69beb8fa-be58-4834-8300-56cfc06059ef"},
     ]
+    time.sleep(20)
     return jsonify(orders)
 
 
